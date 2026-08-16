@@ -1,21 +1,14 @@
-# Pull Request Template
+## What Changed
+Briefly describe, in plain language, what this PR actually changes in the codebase.
 
-## Description
-Please include a summary of the change and which issue is fixed. Include relevant motivation and context.
+## Why This Change
+Explain the reason this change was needed — the bug, the feature request, or the ticket driving it.
 
-Fixes # (issue)
+## How It Was Tested
+Describe exactly how you verified this works, including commands run or manual steps followed.
 
-## Type of change
-- [ ] Bug fix (non-breaking change which fixes an issue)
-- [ ] New feature (non-breaking change which adds functionality)
-- [ ] Breaking change (fix or feature that would cause existing functionality to not work as expected)
-- [ ] Documentation update
+## Screenshot or Log Evidence
+Attach a screenshot, terminal output, or log excerpt that proves the tested behavior above.
 
-## Checklist:
-- [ ] My code follows the style guidelines of this project
-- [ ] I have performed a self-review of my own code
-- [ ] I have commented my code, particularly in hard-to-understand areas
-- [ ] I have made corresponding changes to the documentation
-- [ ] My changes generate no new warnings
-- [ ] I have added tests that prove my fix is effective or that my feature works
-- [ ] New and existing unit tests pass locally with my changes
+## Risks and Dependencies
+Note anything this change could break, and any other PRs, services, or config it depends on.

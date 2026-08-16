@@ -1,6 +1,24 @@
-# This is the CODEOWNERS file.
-# It defines who is responsible for different parts of the codebase.
+# CODEOWNERS
+# Format: <path pattern>  <owner(s)>
+# Replace the placeholder usernames below with real GitHub usernames/teams from your org.
 
-* @kalviumcommunity/devops-instructors
-/src/payments.js @kalviumcommunity/fintech-team
-/src/auth.js @kalviumcommunity/security-team
+# Any change to CI/CD workflow definitions can alter what gets deployed and how.
+# A bad change here can silently disable validation gates for every future PR,
+# so only the DevOps owner should approve edits to this directory.
+/.github/workflows/  @Akash499103
+
+# The database layer controls schema and data integrity. A careless change
+# here can cause data loss or corrupt production data, so it requires review
+# from whoever owns the backend/data layer.
+/src/db/  @Akash499103
+
+# Root-level configuration and dependency manifests (package.json, .env.example,
+# Dockerfile, etc.) affect how the entire app builds and runs. A bad edit here
+# can break every environment at once, so it needs a maintainer-level reviewer.
+/package.json  @Akash499103
+/Dockerfile  @Akash499103
+
+# Public-facing API route definitions are a contract with every client
+# consuming this service. Breaking changes here affect external consumers,
+# so they require sign-off from the API owner before merging.
+/src/routes/  @Akash499103
